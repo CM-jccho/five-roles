@@ -13,5 +13,5 @@
     }
   }
   new MutationObserver(lock).observe(document.documentElement, { childList: true, subtree: true });
-  lock();
+  lock(); setInterval(lock, 400);
 })();
